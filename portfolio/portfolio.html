@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhil's Portfolio</title>
+    <!-- Use Tailwind CSS for easy and responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-slate-900 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-teal-400 rounded-md p-2 transition-colors">Akhil</a>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#about" class="text-slate-300 hover:text-teal-400 rounded-md p-2 transition-colors">About</a>
+                <a href="#skills" class="text-slate-300 hover:text-teal-400 rounded-md p-2 transition-colors">Skills</a>
+                <a href="#projects" class="text-slate-300 hover:text-teal-400 rounded-md p-2 transition-colors">Projects</a>
+                <a href="#contact" class="text-slate-300 hover:text-teal-400 rounded-md p-2 transition-colors">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-md hover:bg-slate-800 transition-colors text-teal-400">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu (initially hidden) -->
+    <div id="mobile-menu" class="hidden md:hidden fixed top-0 left-0 w-full h-full bg-slate-900 z-40 transition-transform transform -translate-x-full">
+        <div class="flex justify-end p-6">
+            <button id="close-menu-button" class="p-2 rounded-md hover:bg-slate-800 transition-colors text-teal-400">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+        <nav class="flex flex-col items-center space-y-4 text-xl">
+            <a href="#about" class="text-slate-300 hover:text-teal-400 rounded-md p-2 transition-colors">About</a>
+            <a href="#skills" class="text-slate-300 hover:text-teal-400 rounded-md p-2 transition-colors">Skills</a>
+            <a href="#projects" class="text-slate-300 hover:text-teal-400 rounded-md p-2 transition-colors">Projects</a>
+            <a href="#contact" class="text-slate-300 hover:text-teal-400 rounded-md p-2 transition-colors">Contact</a>
+        </nav>
+    </div>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center py-20 bg-slate-800 rounded-lg shadow-sm mb-12">
+            <div class="max-w-4xl mx-auto">
+                <!-- Photo Section -->
+                <div class="mb-8">
+                    <img class="w-40 h-40 rounded-full mx-auto object-cover border-4 border-slate-700 shadow-lg"
+                        src="Screenshot (62).png"
+                        alt="Akhil's profile photo">
+                </div>
+                <!-- End Photo Section -->
+                <h1 class="text-5xl md:text-6xl font-extrabold text-white tracking-tight">
+                    Hello, I'm Akhil
+                </h1>
+                <p class="mt-4 text-2xl text-slate-300 font-medium">
+                    A Passionate Full Stack Developer
+                </p>
+                <p class="mt-6 text-lg text-slate-400">
+                    Building beautiful, responsive, and functional web applications from front to back.
+                </p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="#projects" class="px-6 py-3 bg-teal-500 text-slate-900 font-semibold rounded-full hover:bg-teal-600 transition-colors shadow-lg">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="px-6 py-3 border border-slate-700 text-slate-300 font-semibold rounded-full hover:bg-slate-700 transition-colors">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-12">
+            <h2 class="text-3xl font-bold text-center text-teal-400 mb-8">About Me</h2>
+            <div class="bg-slate-800 p-8 rounded-lg shadow-sm max-w-4xl mx-auto">
+                <p class="text-slate-300 text-lg leading-relaxed">
+                    I am a dedicated and results-driven full stack developer with a strong foundation in modern web technologies. My journey in development has equipped me with a comprehensive understanding of both front-end and back-end ecosystems. I enjoy solving complex problems and am always eager to learn new things to build more efficient and scalable applications.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-12">
+            <h2 class="text-3xl font-bold text-center text-teal-400 mb-8">My Skills</h2>
+            <div class="bg-slate-800 p-8 rounded-lg shadow-sm max-w-4xl mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <!-- Example Skill Items -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/100x100/A5B4FC/4338CA?text=HTML" alt="HTML Icon" class="w-16 h-16 mb-2 rounded-full">
+                        <span class="text-lg font-semibold text-slate-200">HTML & CSS</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/100x100/FCA5A5/DC2626?text=JS" alt="JavaScript Icon" class="w-16 h-16 mb-2 rounded-full">
+                        <span class="text-lg font-semibold text-slate-200">JavaScript</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/100x100/99F6E4/0D9488?text=React" alt="React Icon" class="w-16 h-16 mb-2 rounded-full">
+                        <span class="text-lg font-semibold text-slate-200">React</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/100x100/C4B5FD/6D28D9?text=Node" alt="Node.js Icon" class="w-16 h-16 mb-2 rounded-full">
+                        <span class="text-lg font-semibold text-slate-200">Node.js</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/100x100/FBCFE8/BE185D?text=Python" alt="Python Icon" class="w-16 h-16 mb-2 rounded-full">
+                        <span class="text-lg font-semibold text-slate-200">Python</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/100x100/FECDD6/E11D48?text=SQL" alt="SQL Icon" class="w-16 h-16 mb-2 rounded-full">
+                        <span class="text-lg font-semibold text-slate-200">SQL</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/100x100/BFDBFE/1D4ED8?text=MongoDB" alt="MongoDB Icon" class="w-16 h-16 mb-2 rounded-full">
+                        <span class="text-lg font-semibold text-slate-200">MongoDB</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/100x100/D1D5DB/4B5563?text=Git" alt="Git Icon" class="w-16 h-16 mb-2 rounded-full">
+                        <span class="text-lg font-semibold text-slate-200">Git</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-12">
+            <h2 class="text-3xl font-bold text-center text-teal-400 mb-8">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-slate-800 p-6 rounded-lg shadow-sm hover:shadow-lg transition-shadow">
+                    <img src="https://placehold.co/400x250/1e293b/94a3b8?text=Project+1" alt="Project 1" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white">E-commerce Platform</h3>
+                    <p class="text-slate-400 mt-2">
+                        A full-stack e-commerce site with user authentication, product management, and a secure checkout process.
+                    </p>
+                    <a href="#" class="mt-4 inline-block text-teal-400 font-semibold hover:underline">View Project &rarr;</a>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-slate-800 p-6 rounded-lg shadow-sm hover:shadow-lg transition-shadow">
+                    <img src="https://placehold.co/400x250/1e293b/94a3b8?text=Project+2" alt="Project 2" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white">Social Media API</h3>
+                    <p class="text-slate-400 mt-2">
+                        A RESTful API for a social media application, built with Node.js and MongoDB.
+                    </p>
+                    <a href="#" class="mt-4 inline-block text-teal-400 font-semibold hover:underline">View Project &rarr;</a>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-slate-800 p-6 rounded-lg shadow-sm hover:shadow-lg transition-shadow">
+                    <img src="https://placehold.co/400x250/1e293b/94a3b8?text=Project+3" alt="Project 3" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white">Real-time Chat App</h3>
+                    <p class="text-slate-400 mt-2">
+                        A real-time chat application using web sockets, allowing users to communicate instantly.
+                    </p>
+                    <a href="#" class="mt-4 inline-block text-teal-400 font-semibold hover:underline">View Project &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-12">
+            <h2 class="text-3xl font-bold text-center text-teal-400 mb-8">Contact</h2>
+            <div class="bg-slate-800 p-8 rounded-lg shadow-sm max-w-2xl mx-auto text-center">
+                <p class="text-slate-300 text-lg mb-4">
+                    I'm always open to new opportunities and collaborations. Feel free to reach out!
+                </p>
+                <div class="flex items-center justify-center space-x-2">
+                    <svg class="w-6 h-6 text-slate-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                    </svg>
+                    <a href="mailto:akhilgarg064@gmail.com" class="text-lg text-teal-400 hover:underline">akhilgarg064@gmail.com</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-6 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Akhil Garg. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const closeMenuButton = document.getElementById('close-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            mobileMenu.classList.remove('-translate-x-full');
+            mobileMenu.classList.add('translate-x-0');
+        });
+
+        closeMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.add('-translate-x-full');
+            mobileMenu.classList.remove('translate-x-0');
+            // Hide after transition
+            setTimeout(() => mobileMenu.classList.add('hidden'), 300);
+        });
+
+        // Close menu when a link is clicked
+        const menuLinks = mobileMenu.querySelectorAll('a');
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('-translate-x-full');
+                mobileMenu.classList.remove('translate-x-0');
+                setTimeout(() => mobileMenu.classList.add('hidden'), 300);
+            });
+        });
+    </script>
+
+</body>
+</html>
